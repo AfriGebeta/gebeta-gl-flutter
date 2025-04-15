@@ -127,7 +127,7 @@ class _MyHomePageState extends State<MyHomePage> {
             String styleString = snapshot.data!;
             return GebetaMap(
               compassViewPosition: CompassViewPosition.topRight,
-              styleString: styleString,
+              styleString: styleString, // remove line to use default style
               initialCameraPosition: CameraPosition(
                 target: LatLng(9.0192, 38.7525), // Addis Ababa
                 zoom: 10.0,

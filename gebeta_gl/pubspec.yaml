@@ -1,6 +1,6 @@
 name: gebeta_gl
 description: A Flutter plugin for integrating MapLibre Maps inside a Flutter application on Android, iOS and web platforms.
-version: 0.22.2
+version: 0.22.3
 repository: https://github.com/AfriGebeta/gebeta-gl-flutter
 issue_tracker: https://github.com/AfriGebeta/gebeta-gl-flutter/issues
 

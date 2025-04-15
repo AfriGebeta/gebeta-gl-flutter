@@ -5,7 +5,7 @@ typedef MaplibreStyles = MapLibreStyles;
 
 /// MapLibre styles used mostly for demonstration.
 abstract class MapLibreStyles {
-  /// A very simple MapLibre demo style that shows only countries with their
-  /// boundaries.
-  static const String demo = "https://demotiles.gebeta.app/style.json";
+  /// The standard Gebeta Maps style loaded from the statically hosted style URL.
+  /// This is the same style used in the React version of the SDK.
+  static const String demo = 'https://tiles.gebeta.app/styles/standard/style.json';
 }
